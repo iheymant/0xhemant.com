@@ -1,5 +1,18 @@
 export const navUpdates = [
   {
+    id: "tracekeep-v0.3.0",
+
+    category: "Update",
+
+    title: "Tracekeep's new version is OUT!",
+
+    href: "/builds/tracekeep/",
+
+    buttonLabel: "Install now",
+
+    publishedAt: "2026-12-05",
+  },
+  {
     id: "tracekeep-v0.2.0",
 
     category: "Update",
