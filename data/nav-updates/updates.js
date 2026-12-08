@@ -1,5 +1,18 @@
 export const navUpdates = [
   {
+    id: "voicekeep-v0.2.0",
+
+    category: "Update",
+
+    title: "Voicekeep's new version is OUT!",
+
+    href: "/builds/voicekeep/",
+
+    buttonLabel: "Install now",
+
+    publishedAt: "2026-12-08",
+  },
+  {
     id: "tracekeep-v0.3.0",
 
     category: "Update",
