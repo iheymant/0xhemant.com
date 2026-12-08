@@ -1,17 +1,15 @@
 import { formatRelativeDate } from "/js/utils/format-relative-date.js";
 import { buildsProjectsData } from "/data/builds/index.js";
-export function renderPrivacy(
-  privacyContent
-) {
 
+export function renderPrivacy(privacyContent, build) {
   const lastUpdatedDate = formatRelativeDate(privacyContent.updatedAt);
-  const voicekeepData = buildsProjectsData.find(buildsProjectsData => buildsProjectsData.id === 'voicekeep'); 
+  const buildName = buildsProjectsData.find(
+    (buildsProjectsData) => buildsProjectsData.id === build,
+  );
 
-  const sectionsHTML =
-    privacyContent.sections.map(
-      section => {
-
-        return `
+  const sectionsHTML = privacyContent.sections
+    .map((section) => {
+      return `
 
           <article class="legal-section">
 
@@ -31,11 +29,8 @@ export function renderPrivacy(
           </article>
 
         `;
-
-      }
-    ).join('');
-
-
+    })
+    .join("");
 
   return `
 
@@ -76,7 +71,7 @@ export function renderPrivacy(
 
                 <span class="legal-meta-value">
 
-                  ${voicekeepData.version}
+                  ${buildName.version}
 
                 </span>
 
@@ -139,5 +134,4 @@ export function renderPrivacy(
     </section>
 
   `;
-
 }

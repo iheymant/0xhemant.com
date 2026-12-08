@@ -4,14 +4,14 @@ import { renderPrivacy } from "/js/components/builds/render-builds/render-privac
 export function renderVoicekeepPrivacy() {
 
   const app = document.querySelector('#app');
-  
+
   if (!app) return;
 
   app.innerHTML =`
 
     <main class="legal-page">
 
-      ${renderPrivacy(voicekeepPrivacyContent)}
+      ${renderPrivacy(voicekeepPrivacyContent , 'voicekeep')}
 
     </main>
 
