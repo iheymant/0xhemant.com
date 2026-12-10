@@ -45,7 +45,21 @@ export const buildsProjectsData = [
           type: "svg",
           value: "moveUpRightArrow",
         },
-        order: 1,
+        order: 3,
+      },
+      {
+        id: "repo",
+        label: "View GitHub repo",
+        href: "https://github.com/iheymant/voiceKeep-extension",
+        external: true,
+        mobileOnly: false,
+        desktopOnly: false,
+        visible: true,
+        icon: {
+          type: "image",
+          value: "/assets/branding/external-brands/Github.svg",
+        },
+        order: 2,
       },
     ],
     seo: {
