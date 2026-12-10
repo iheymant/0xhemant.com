@@ -4,6 +4,7 @@ import { renderIcon } from "/js/utils/render-icon.js";;
 export function renderLinks(project) {
   const linksHTML = project.resourceLinks
     .filter((link) => link?.href)
+    .sort ((a , b) => (a.order ?? Infinity) - (b.order ?? Infinity))
     .map(
       (link) => `
       <a
@@ -14,7 +15,7 @@ export function renderLinks(project) {
       >
         <span>${link.label}</span>
         ${renderIcon(link.icon)}
-        
+
       </a>
     `,
     )
