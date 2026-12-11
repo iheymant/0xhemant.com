@@ -1,30 +1,38 @@
 export const voicekeepScreenshots = [
   {
     image:
-      "/assets/builds/images/voicekeep/screenshots/voicekeep-transcript-preview.png",
+      "/assets/builds/images/voicekeep/screenshots/voicekeep-1-hero.png",
 
-    title: "Capture conversations",
+    title: "Never miss a word again.",
 
-    description: "Store important discussions while they happen.",
+    description: "VoiceKeep turns your Google Meet captions into a clean transcript, with names and times",
 
     currentFocused: true,
   },
 
   {
     image:
-      "/assets/builds/images/voicekeep/screenshots/voicekeep-extenstion-transcript-downloadable-preview.png",
+      "/assets/builds/images/voicekeep/screenshots/voicekeep-2-capturing.png",
 
-    title: "download any previous meetings",
+    title: "Turn on captions. That's it",
 
-    description: "Find context from earlier conversations.",
+    description: "Capture starts by itself and saves every few seconds, so there's nothing to press during the call.",
   },
 
   {
     image:
-      "/assets/builds/images/voicekeep/screenshots/voicekeep-extension-popup-preview.png",
+      "/assets/builds/images/voicekeep/screenshots/voicekeep-4-dark.png",
 
-    title: "Export and organize",
+    title: "Easy on the eyes.",
 
-    description: "Keep meeting information accessible outside the extension.",
+    description: "The transcript follows your system's light or dark mode.",
+  },
+  {
+    image:
+      "/assets/builds/images/voicekeep/screenshots/voicekeep-5-download.png",
+
+    title: "Download it. Print it. Save it as a PDF.",
+
+    description: "One click when the meeting ends. It opens anywhere and needs no internet.",
   },
 ];
