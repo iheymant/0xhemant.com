@@ -53,8 +53,8 @@
 /* responsiveness */
 @import "/css/responsive/legal-responsive.css";
 @import "/css/builds/builds-css/responsive.css";
-@import "/css/responsive/legal-responsive.css"
-    
+@import "/css/responsive/legal-responsive.css";
+
 
 @import "/css/components/lightbox.css";
 @import "/css/theme/motion.css";
