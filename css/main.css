@@ -4362,6 +4362,10 @@ body.mobile-menu-open {
   border-color: var(--border);
 }
 
+body[data-hide-theme] .theme-switch {
+  display: none;
+}
+
 @media (max-width: 768px) {
 
   .legal-page-section {
