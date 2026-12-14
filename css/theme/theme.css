@@ -102,3 +102,7 @@
   background: var(--surface);
   border-color: var(--border);
 }
+
+body[data-hide-theme] .theme-switch {
+  display: none;
+}
