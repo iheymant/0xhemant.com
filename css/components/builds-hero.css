@@ -26,7 +26,7 @@
 
 .build-hero-description {
   margin: 0;
-  font-size: 1rem;
+  font-size: var(--text-base);
   line-height: 1.7;
   max-width: 65ch;
 }

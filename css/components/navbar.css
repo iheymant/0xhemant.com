@@ -22,21 +22,20 @@
   max-height: 68px;
 
   transition:
-    max-height 1.5s cubic-bezier(0.16, 1, 0.3, 1),
-    background-color .8s ease,
-    backdrop-filter .8s ease,
-    box-shadow .8s ease,
-    /* border-color .3s ease; */
+    max-height var(--menu-duration) var(--ease-out),
+    background-color var(--menu-duration) ease,
+    backdrop-filter var(--menu-duration) ease,
+    box-shadow var(--menu-duration) ease,
+    transform .3s ease;
+}
+
+.site-header.hidden:not(.dropdown-active):not(:focus-within) {
+  transform: translateY(calc(-100% - var(--navbar-offset)));
 }
 
 .site-header.scrolled {
   backdrop-filter: blur(12px);
   background: transparent;
-  border-bottom:
-    1px solid rgba(255,
-      255,
-      255,
-      .06);
   box-shadow:
     0 4px 20px rgba(0,
       0,
@@ -55,7 +54,7 @@
 .site-header.dropdown-active {
   box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08);
 
-  max-height: 520px;
+  max-height: var(--menu-height, 80vh);
 }
 
 .logo {
@@ -89,3 +88,21 @@
 
 }
 
+.site-header {
+  border-bottom: 1px solid transparent;
+}
+
+.site-header.scrolled,
+.site-header.dropdown-active,
+.site-header.menu-closing {
+  border-bottom-color: var(--border);
+}
+
+.site-header.menu-closing,
+.site-header.scrolled.menu-closing {
+  background: var(--bg);
+}
+
+.site-header {
+  max-height: 60px;
+}

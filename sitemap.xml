@@ -1,48 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
-
-<urlset
-xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-  <url>
-    <loc>https://0xhemant.com/</loc>
-  </url>
-
-  <url>
-    <loc>https://0xhemant.com/builds/</loc>
-  </url>
-
-  <url>
-    <loc>https://0xhemant.com/builds/live/</loc>
-  </url>
-
-  <url>
-    <loc>https://0xhemant.com/builds/experimental/</loc>
-  </url>
-
-  <url>
-    <loc>https://0xhemant.com/builds/conceptual/</loc>
-  </url>
-
-  <url>
-    <loc>https://0xhemant.com/builds/voicekeep/</loc>
-  </url>
-
-  <url>
-    <loc>
-      https://0xhemant.com/builds/voicekeep/privacy/
-    </loc>
-  </url>
-
-  <url>
-    <loc>
-      https://0xhemant.com/builds/tracekeep/
-    </loc>
-  </url>
-  
-  <url>
-    <loc>
-      https://0xhemant.com/builds/tracekeep/privacy/
-    </loc>
-  </url>
-
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://0xhemant.com/</loc></url>
+  <url><loc>https://0xhemant.com/builds/</loc></url>
+  <url><loc>https://0xhemant.com/builds/live/</loc></url>
+  <url><loc>https://0xhemant.com/builds/experimental/</loc></url>
+  <url><loc>https://0xhemant.com/builds/conceptual/</loc></url>
+  <url><loc>https://0xhemant.com/builds/resonance/demo/</loc></url>
+  <url><loc>https://0xhemant.com/support/</loc></url>
+  <url><loc>https://0xhemant.com/builds/voicekeep/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://0xhemant.com/builds/voicekeep/privacy/</loc></url>
+  <url><loc>https://0xhemant.com/builds/tracekeep/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://0xhemant.com/builds/tracekeep/privacy/</loc></url>
+  <url><loc>https://0xhemant.com/legal/privacy/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://0xhemant.com/legal/terms/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://0xhemant.com/legal/notice/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://0xhemant.com/updates/</loc></url>
 </urlset>

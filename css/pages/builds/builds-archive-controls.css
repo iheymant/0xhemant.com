@@ -40,3 +40,99 @@
   border-color: var(--primary);
 
 }
+.archive-filter[aria-pressed="true"] {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.builds-archive-controls :is(button, select) {
+  min-height: 44px;
+}
+
+.build-archive-card-link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.builds-archive-controls {
+  flex-wrap: wrap;
+}
+
+@media (max-width: 768px) {
+
+  .builds-archive-controls {
+
+    flex-wrap: nowrap;
+
+    overflow-x: auto;
+
+  }
+
+}
+
+.builds-archive-controls {
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.builds-archive-controls .archive-filter {
+  padding: 0 1rem;
+  color: var(--text-muted);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  font: inherit;
+  font-size: var(--text-sm);
+  text-transform: capitalize;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color var(--hover-duration) ease, border-color var(--hover-duration) ease;
+}
+
+.builds-archive-controls .archive-filter:hover {
+  color: var(--text);
+  border-color: var(--border-strong);
+}
+
+.builds-archive-controls .archive-filter[aria-pressed="true"] {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+.builds-archive-controls label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-left: auto;
+  color: var(--text-muted);
+  font-size: var(--text-sm);
+  white-space: nowrap;
+}
+
+.builds-archive-controls select {
+  appearance: none;
+  padding: 0 2.25rem 0 1rem;
+  color: var(--text);
+  background:
+    linear-gradient(45deg, transparent 50%, currentColor 50%) right 1.05rem center / 5px 5px no-repeat,
+    linear-gradient(-45deg, transparent 50%, currentColor 50%) right 0.75rem center / 5px 5px no-repeat,
+    var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  font: inherit;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .builds-archive-controls {
+    flex-wrap: wrap;
+    overflow: visible;
+  }
+
+  .builds-archive-controls label {
+    width: 100%;
+    margin: 0.5rem 0 0;
+    justify-content: flex-end;
+  }
+}

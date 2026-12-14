@@ -10,7 +10,7 @@
   width: 100%;
   max-width: 400px;
   padding: 0.5rem;
-  font-size: 1rem;
+  font-size: var(--text-base);
   border: 1px solid var(--border-color);
   border-radius: 4px;
 }
@@ -40,4 +40,7 @@ input[type="file"]{
   font-weight: bold;
   color: var(--primary);
   text-decoration: none;
+}
+.audio-upload-input {
+  max-width: 100%;
 }

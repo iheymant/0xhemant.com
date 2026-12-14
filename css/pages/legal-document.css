@@ -1,0 +1,10 @@
+.legal-document { padding-block: 7rem 4rem; }
+.legal-document > * { max-width: 70ch; }
+.legal-document section { scroll-margin-top: calc(var(--navbar-offset) + 5rem); margin-top: 2rem; }
+.legal-document a { color: var(--accent); }
+.legal-document nav { margin-block: 1.5rem; }
+.legal-document h2 a { color: var(--text); text-decoration: none; }
+.updates-list { list-style: none; padding: 0; margin-top: 1.5rem; }
+.updates-list li { display: grid; grid-template-columns: 7rem 1fr; gap: 1rem; padding-block: 0.9rem; border-bottom: 1px solid var(--divider); }
+.updates-list time { color: var(--text-muted); }
+@media (max-width: 480px) { .updates-list li { grid-template-columns: 1fr; gap: 0.25rem; } }

@@ -1,4 +1,5 @@
 import { footerData } from "/data/navigation/footer-data.js";
+import { applyTheme } from "/js/features/theme.js";
 import { renderIcon } from "/js/utils/render-icon.js";
 
 export function loadFooter() {
@@ -45,7 +46,7 @@ export function loadFooter() {
 
   footerElement.innerHTML = `
 
-    <footer class="site-footer" id="footer">
+    <div class="site-footer">
 
       <div class="footer-container container">
 
@@ -99,6 +100,7 @@ export function loadFooter() {
             © 2026 0xhemant
           </p>
 
+          <div class="theme-switch" data-theme-switch="footer"></div>
           <p class="footer-note">
             Designed and engineered.
           </p>
@@ -107,7 +109,9 @@ export function loadFooter() {
 
       </div>
 
-    </footer>
+    </div>
 
   `;
+
+  applyTheme();
 }

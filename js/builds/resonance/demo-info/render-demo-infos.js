@@ -1,4 +1,4 @@
-import { buildsProjectsData } from "/data/builds/index.js";
+import { buildsProjectsData } from "/js/features/builds.js";
 import { formatRelativeDate } from "/js/utils/format-relative-date.js";
 
 export function renderDemoInfos() {

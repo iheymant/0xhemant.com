@@ -47,7 +47,7 @@
 
 
   background:
-    rgba(255, 255, 255, 0.72);
+    color-mix(in srgb, var(--surface) 72%, transparent);
 
   transition:
     max-height var(--transition-dropdown) cubic-bezier(0.22, 1, 0.36, 1),
@@ -66,7 +66,7 @@
   pointer-events: all;
 
   border-top:
-    1px solid rgba(255, 255, 255, 0.08);
+    1px solid color-mix(in srgb, var(--text) 8%, transparent);
 }
 
 .site-header.mobile-open {
@@ -134,10 +134,10 @@
   color: var(--text);
 
   background:
-    rgba(255, 255, 255, 0.18);
+    color-mix(in srgb, var(--surface) 18%, transparent);
 
   border:
-    1px solid rgba(255, 255, 255, 0.08);
+    1px solid color-mix(in srgb, var(--text) 8%, transparent);
 
   transition:
     transform 0.25s ease,
@@ -151,10 +151,10 @@
   transform: translateY(-2px);
 
   background:
-    rgba(255, 255, 255, 0.45);
+    color-mix(in srgb, var(--surface) 45%, transparent);
 
   border-color:
-    rgba(255, 255, 255, 0.16);
+    color-mix(in srgb, var(--text) 16%, transparent);
 
   opacity: var(--opacity-hover);
 }
@@ -344,9 +344,9 @@
 .dropdown-card:hover {
   transform: translateY(-3px);
 
-  background: rgba(255, 255, 255, 0.45);
+  background: color-mix(in srgb, var(--surface) 45%, transparent);
 
-  border-color: rgba(255, 255, 255, 0.16);
+  border-color: color-mix(in srgb, var(--text) 16%, transparent);
 
   opacity: var(--opacity-hover);
 }

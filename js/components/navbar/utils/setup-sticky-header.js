@@ -24,7 +24,7 @@ export function setupStickyHeader() {
 
     /* SCROLLED STATE */
 
-    if (currentScrollY > 40) {
+    if (currentScrollY > (header.classList.contains("scrolled") ? 16 : 56)) {
 
       header.classList.add(
         'scrolled'

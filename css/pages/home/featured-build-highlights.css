@@ -4,7 +4,7 @@
 
   flex-direction: column;
 
-  gap: var(--space-xm);
+  gap: var(--space-sm);
 
   opacity: 0.8;
 
@@ -18,7 +18,7 @@
 
   align-items: center;
 
-  gap: var(--space-xm);
+  gap: var(--space-sm);
 
 }
 
@@ -39,11 +39,6 @@
   font-size: var(--text-xs);
 
   background:
-    rgba(
-      255,
-      255,
-      255,
-      .08
-    );
+    color-mix(in srgb, var(--surface) 8%, transparent);
 
 }

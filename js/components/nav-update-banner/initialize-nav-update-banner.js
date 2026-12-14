@@ -11,6 +11,7 @@ export function initializeNavUpdateBanner() {
 
   if (!shouldRenderNavUpdateBanner()) {
     document.body.classList.remove("has-update-banner");
+      document.body.style.removeProperty("--navbar-offset");
 
     return;
   }
@@ -18,6 +19,11 @@ export function initializeNavUpdateBanner() {
   document.body.classList.add("has-update-banner");
 
   bannerContainer.classList.add('active');
+
+  new ResizeObserver(() => {
+    const visible = document.body.classList.contains("has-update-banner");
+    document.body.style.setProperty("--navbar-offset", visible ? `${bannerContainer.offsetHeight}px` : "0px");
+  }).observe(bannerContainer);
 
   bannerContainer.innerHTML = renderNavUpdateBanner();
 
@@ -33,6 +39,7 @@ export function initializeNavUpdateBanner() {
     banner.classList.add("nav-updates--hidden");
 
     document.body.classList.remove("has-update-banner");
+      document.body.style.removeProperty("--navbar-offset");
   });
 
   let bannerHidden = false;
@@ -41,6 +48,7 @@ export function initializeNavUpdateBanner() {
     if (window.scrollY > 400) {
       banner.classList.add("nav-updates--hidden");
       document.body.classList.remove("has-update-banner");
+      document.body.style.removeProperty("--navbar-offset");
 
       window.removeEventListener("scroll", handleScroll);
     }

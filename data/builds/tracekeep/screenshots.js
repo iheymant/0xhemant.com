@@ -1,7 +1,9 @@
 export const tracekeepScreenshots = [
   {
     image:
-      "/assets/builds/images/tracekeep/screenshots/web-1-see-every-change.png",
+      "/assets/builds/images/tracekeep/screenshots/web-1-see-every-change.webp",
+    width: 1600,
+    height: 900,
 
     title: "See every follower change with TraceKeep",
 
@@ -12,7 +14,9 @@ export const tracekeepScreenshots = [
 
   {
     image:
-      "/assets/builds/images/tracekeep/screenshots/web-2-first-snapshot-3-steps.png",
+      "/assets/builds/images/tracekeep/screenshots/web-2-first-snapshot-3-steps.webp",
+    width: 1600,
+    height: 900,
 
     title: "From first click to first snapshot.",
 
@@ -21,7 +25,9 @@ export const tracekeepScreenshots = [
 
   {
     image:
-      "/assets/builds/images/tracekeep/screenshots/web-3-responsible-by-design.png",
+      "/assets/builds/images/tracekeep/screenshots/web-3-responsible-by-design.webp",
+    width: 1600,
+    height: 900,
 
     title: "Built to track changes, not invade privacy",
 
@@ -29,7 +35,9 @@ export const tracekeepScreenshots = [
   },
   {
     image:
-      "/assets/builds/images/tracekeep/screenshots/web-4-sync-states.png",
+      "/assets/builds/images/tracekeep/screenshots/web-4-sync-states.webp",
+    width: 1600,
+    height: 900,
 
     title: "A sync you can see and pause",
 
@@ -37,7 +45,9 @@ export const tracekeepScreenshots = [
   },
   {
     image:
-      "/assets/builds/images/tracekeep/screenshots/web-5-personal-and-brand.png",
+      "/assets/builds/images/tracekeep/screenshots/web-5-personal-and-brand.webp",
+    width: 1600,
+    height: 900,
 
     title: "Track your account and your brand side by side",
 

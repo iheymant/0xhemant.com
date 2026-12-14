@@ -39,7 +39,7 @@
     linear-gradient(
       90deg,
       transparent,
-      rgba(255,255,255,0.9),
+      color-mix(in srgb, var(--surface) 90%, transparent),
       transparent
     );
 
@@ -79,12 +79,12 @@
   background:
     linear-gradient(
       90deg,
-      rgba(255,255,255,0.98) 0%,
-      rgba(255,255,255,0.95) 28%,
-      rgba(255,255,255,0.90) 45%,
-      rgba(255,255,255,0.72) 62%,
-      rgba(255,255,255,0.30) 82%,
-      rgba(255,255,255,0.08) 100%
+      color-mix(in srgb, var(--surface) 98%, transparent) 0%,
+      color-mix(in srgb, var(--surface) 95%, transparent) 28%,
+      color-mix(in srgb, var(--surface) 90%, transparent) 45%,
+      color-mix(in srgb, var(--surface) 72%, transparent) 62%,
+      color-mix(in srgb, var(--surface) 30%, transparent) 82%,
+      color-mix(in srgb, var(--surface) 8%, transparent) 100%
     );
 }
 
@@ -220,3 +220,48 @@
   flex-shrink: 0;
 }
 
+
+
+@media (max-width: 900px) {
+
+  .focus-build-card {
+    min-height: auto;
+  }
+
+  .focus-build-overlay {
+    background:
+      linear-gradient(
+        180deg,
+        color-mix(in srgb, var(--surface) 96%, transparent),
+        color-mix(in srgb, var(--surface) 85%, transparent)
+      );
+  }
+
+  .focus-build-content {
+    max-width: 100%;
+
+    padding: var(--padding-xl);
+  }
+
+  .focus-build-footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+}
+
+@media (max-width: 640px) {
+
+  .focus-build-content {
+    padding: var(--padding-lg);
+  }
+
+  .focus-build-title {
+    font-size: 2.5rem;
+  }
+
+  .focus-build-tagline {
+    font-size: var(--text-base);
+  }
+
+}

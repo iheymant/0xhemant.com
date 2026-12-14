@@ -1,0 +1,55 @@
+.popup-menu {
+  position: fixed;
+  z-index: 10000;
+  min-width: 9.5rem;
+  padding: 0.35rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-md);
+}
+
+.popup-menu button {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  width: 100%;
+  min-height: 36px;
+  padding: 0 0.65rem;
+  color: var(--text);
+  background: transparent;
+  border: 0;
+  border-radius: calc(var(--radius) - 0.25rem);
+  font: inherit;
+  font-size: var(--text-sm);
+  text-align: left;
+  cursor: pointer;
+}
+
+.popup-menu button:hover,
+.popup-menu button:focus-visible {
+  background: var(--bg-secondary);
+  outline: none;
+}
+
+.popup-menu span {
+  margin-right: auto;
+}
+
+.popup-menu [aria-checked="true"] {
+  color: var(--accent);
+}
+
+.popup-menu-check {
+  visibility: hidden;
+}
+
+.popup-menu [aria-checked="true"] .popup-menu-check {
+  visibility: visible;
+}
+
+@media (pointer: coarse) {
+  .popup-menu button {
+    min-height: 44px;
+  }
+}

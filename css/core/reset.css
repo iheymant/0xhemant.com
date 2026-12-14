@@ -23,7 +23,7 @@ body::selection {
 
 body.has-update-banner {
 
-  --navbar-offset: 29px;
+  --navbar-offset: 0px;
 
 }
 
@@ -32,4 +32,9 @@ body {
 }
 
 input {
-  caret-color: var(--bg);} 
+  caret-color: var(--text);} 
+
+body {
+  padding-top: var(--navbar-offset);
+  transition: padding-top var(--menu-duration) var(--ease-out);
+}
