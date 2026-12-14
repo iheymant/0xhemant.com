@@ -6,11 +6,10 @@ export const navbarData = [
     deskstopOnly: false,
     external: false,
     dropdown: false,
-
   },
   {
     name: "Builds",
-    id:"builds-menu",
+    id: "builds-menu",
     url: "/builds/",
     mobileOnly: false,
     deskstopOnly: false,
@@ -25,31 +24,32 @@ export const navbarData = [
         description: "Unfinished systems and future concepts",
         mobileOnly: false,
         deskstopOnly: false,
-        external: false
-
-      }, {
+        external: false,
+      },
+      {
         name: "Experimental",
         url: "/builds/experimental",
         description: "Interaction tests and evolving ideas",
         mobileOnly: false,
         deskstopOnly: false,
-        external: false
-      }, {
+        external: false,
+      },
+      {
         name: "Live",
         url: "/builds/live",
         description: "Public systems currently deployed",
         mobileOnly: false,
         deskstopOnly: false,
-        external: false
+        external: false,
       },
-    ]
+    ],
   },
-  // {
-  //   name: "Thoughts",
-  //   url: "/thoughts/",
-  //   mobileOnly: false,
-  //   deskstopOnly: false,
-  //   external: false,
-  //   dropdown: false,
-  // },
+  {
+    name: "Support",
+    url: "/support",
+    mobileOnly: false,
+    deskstopOnly: false,
+    external: false,
+    dropdown: false,
+  },
 ];

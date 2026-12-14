@@ -81,3 +81,21 @@
 
   transform: rotate(-45deg);
 }
+@media (max-width: 768px) {
+  .ham-menu {
+    display: flex;
+    z-index: 2000;
+  }
+}
+
+@media (min-width: 769px) {
+  .ham-menu {
+    display: none;
+  }
+}
+
+@media (min-width: 768.02px) and (max-width: 768.98px) {
+  .ham-menu {
+    display: none;
+  }
+}

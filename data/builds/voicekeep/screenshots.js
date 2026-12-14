@@ -1,7 +1,9 @@
 export const voicekeepScreenshots = [
   {
     image:
-      "/assets/builds/images/voicekeep/screenshots/voicekeep-1-hero.png",
+      "/assets/builds/images/voicekeep/screenshots/voicekeep-1-hero.webp",
+    width: 1600,
+    height: 1000,
 
     title: "Never miss a word again.",
 
@@ -12,7 +14,9 @@ export const voicekeepScreenshots = [
 
   {
     image:
-      "/assets/builds/images/voicekeep/screenshots/voicekeep-2-capturing.png",
+      "/assets/builds/images/voicekeep/screenshots/voicekeep-2-capturing.webp",
+    width: 1600,
+    height: 1000,
 
     title: "Turn on captions. That's it",
 
@@ -21,7 +25,9 @@ export const voicekeepScreenshots = [
 
   {
     image:
-      "/assets/builds/images/voicekeep/screenshots/voicekeep-4-dark.png",
+      "/assets/builds/images/voicekeep/screenshots/voicekeep-4-dark.webp",
+    width: 1600,
+    height: 1000,
 
     title: "Easy on the eyes.",
 
@@ -29,7 +35,9 @@ export const voicekeepScreenshots = [
   },
   {
     image:
-      "/assets/builds/images/voicekeep/screenshots/voicekeep-5-download.png",
+      "/assets/builds/images/voicekeep/screenshots/voicekeep-5-download.webp",
+    width: 1600,
+    height: 1000,
 
     title: "Download it. Print it. Save it as a PDF.",
 

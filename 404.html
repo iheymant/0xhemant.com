@@ -1,44 +1,46 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Unknown Build</title>
-    <meta
-      property="og:image"
-      content="https://0xhemant.com/assets/branding/meta/og/og-primary.png" />
-
-    <meta
-      property="og:image:width"
-      content="1200" />
-
-    <meta
-      property="og:image:height"
-      content="630" />
-
-    <meta
-      property="og:type"
-      content="website" />
-    <link
-      rel="icon"
-      type="image/svg+xml"
-      sizes="32x32"
-      href="/assets/branding/favicon/favicon-32-primary-normal-border.svg" />
-
-    <link
-      rel="icon"
-      type="image/svg+xml"
-      sizes="16x16"
-      href="/assets/branding/favicon/favicon-16-primary-normal-border.svg" />
+    <meta charset="UTF-8" />
+    <script>
+      (() => {
+        let mode;
+        try { mode = localStorage.getItem("theme"); } catch {}
+        const system = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        document.documentElement.dataset.theme = mode && mode !== "system" ? mode : system;
+      })();
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Page not found | 0xhemant</title>
+    <meta name="description" content="Builds, tools and experiments by 0xhemant." />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <meta name="robots" content="noindex" />
+    <meta property="og:site_name" content="0xhemant" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Page not found | 0xhemant" />
+    <meta property="og:description" content="Builds, tools and experiments by 0xhemant." />
+    <meta property="og:url" content="https://0xhemant.com/404.html" />
+    <meta property="og:image" content="https://0xhemant.com/assets/branding/meta/og/og-primary.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="/assets/branding/favicon/favicon-32-primary-normal-border.svg" />
+    <link rel="apple-touch-icon" href="/assets/branding/favicon/0xhemant-touch-icon.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
     <link rel="stylesheet" href="/css/main.css" />
     <link rel="stylesheet" href="/css/pages/404.css" />
   </head>
   <body>
+    <noscript>
+      <h1>Page not found | 0xhemant</h1>
+      <p>Builds, tools and experiments by 0xhemant.</p>
+      <p>This site needs JavaScript. <a href="/">Home</a> · <a href="/builds/">Builds</a> · <a href="/support/">Support</a></p>
+    </noscript>
     <div id="header"></div>
     <main>
       <section id="error-section">
         <div class="container">
-          <h2 class="error-heading">404 - Page Not Found</h2>
+          <h1 class="error-heading">404 - Page Not Found</h1>
           <p class="error-description">The page you are looking for does not
             exist.</p>
           <div class="error-link-container">

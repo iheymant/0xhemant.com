@@ -1,5 +1,5 @@
 import { formatRelativeDate } from "/js/utils/format-relative-date.js";
-import { buildsProjectsData } from "/data/builds/index.js";
+import { buildsProjectsData } from "/js/features/builds.js";
 
 export function renderPrivacy(privacyContent, build) {
   const lastUpdatedDate = formatRelativeDate(privacyContent.updatedAt);

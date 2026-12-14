@@ -1,3 +1,5 @@
+import { legalPages } from "../legal/index.js";
+
 export const footerData = [
   {
     section: 'Navigation',
@@ -47,5 +49,12 @@ export const footerData = [
         },
       }
     ]
-  }
+  },
+  {
+    section: "Legal",
+    links: [
+      { name: "Updates", url: "/updates/", external: false },
+      ...legalPages.map(({ id, title }) => ({ name: title, url: `/legal/${id}/`, external: false })),
+    ],
+  },
 ]

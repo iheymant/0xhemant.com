@@ -1,19 +1,47 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta charset="UTF-8" />
+    <script>
+      (() => {
+        let mode;
+        try { mode = localStorage.getItem("theme"); } catch {}
+        const system = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        document.documentElement.dataset.theme = mode && mode !== "system" ? mode : system;
+      })();
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Thoughts | 0xhemant</title>
+    <meta name="description" content="Builds, tools and experiments by 0xhemant." />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <meta name="robots" content="noindex" />
+    <meta property="og:site_name" content="0xhemant" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Thoughts | 0xhemant" />
+    <meta property="og:description" content="Builds, tools and experiments by 0xhemant." />
+    <meta property="og:url" content="https://0xhemant.com/thoughts/" />
+    <meta property="og:image" content="https://0xhemant.com/assets/branding/meta/og/og-primary.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="/assets/branding/favicon/favicon-32-primary-normal-border.svg" />
+    <link rel="apple-touch-icon" href="/assets/branding/favicon/0xhemant-touch-icon.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
     <link rel="stylesheet" href="/css/pages/thoughts.css" />
     <link rel="stylesheet" href="/css/main.css" />
   </head>
   <body>
+    <noscript>
+      <h1>Thoughts | 0xhemant</h1>
+      <p>Builds, tools and experiments by 0xhemant.</p>
+      <p>This site needs JavaScript. <a href="/">Home</a> · <a href="/builds/">Builds</a> · <a href="/support/">Support</a></p>
+    </noscript>
     <header id="header"></header>
 
     <main>
       <section id="thoughts">
         <div class="container">
-          <h2>Thoughts</h2>
+          <h1>Thoughts</h1>
           <p>Coming soon...</p>
         </div>
       </section>

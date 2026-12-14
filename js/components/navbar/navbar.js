@@ -8,6 +8,8 @@ import { setActiveLink } from "/js/components/navbar/utils/set-active-link.js";
 
 import { setupStickyHeader } from "/js/components/navbar/utils/setup-sticky-header.js";
 
+import { initializeTheme } from "/js/features/theme.js";
+
 export function loadNavbar() {
   const header = document.querySelector("#header");
 
@@ -22,4 +24,6 @@ export function loadNavbar() {
   setupStickyHeader();
 
   setActiveLink();
+
+  initializeTheme();
 }

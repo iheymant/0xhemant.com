@@ -22,6 +22,7 @@ export function renderMobileMenu() {
       >
 
         ${renderMobileMainLinks()}
+        <div class="theme-switch theme-switch--menu" data-theme-switch="mobileMenu"></div>
 
       </div>
 

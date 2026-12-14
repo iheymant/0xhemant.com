@@ -22,6 +22,31 @@ export function setupMobileMenu() {
     return;
   }
 
+  hamMenu.setAttribute("aria-label", "Menu");
+  hamMenu.setAttribute("aria-expanded", "false");
+  mobileMenu.inert = true;
+
+  function setMenuState(isOpen) {
+    hamMenu.setAttribute("aria-expanded", String(isOpen));
+    mobileMenu.inert = !isOpen;
+    document.documentElement.style.overflow = isOpen ? "hidden" : "";
+    document.querySelectorAll("main, #footer, .nav-update-banner").forEach((element) => {
+      element.inert = isOpen;
+    });
+  }
+
+  function updatePanelAccess() {
+    panels.forEach((panel) => {
+      panel.inert = panel !== panelStack[panelStack.length - 1];
+    });
+  }
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key !== "Escape" || !mobileMenu.classList.contains("active")) return;
+    closeMenu();
+    hamMenu.focus();
+  });
+
   /* PANEL STACK */
 
   const panelStack = [mainPanel];
@@ -36,12 +61,14 @@ export function setupMobileMenu() {
     panelStack.length = 0;
     panelStack.push(mainPanel);
     delete mobileMenu.dataset.depth;
+    updatePanelAccess();
   }
 
   /* OPEN MENU */
 
   function openMenu() {
     mobileMenu.classList.add("active");
+    setMenuState(true);
     hamMenu.classList.add("active");
     document.body.classList.add("mobile-menu-open");
     siteHeader.classList.remove("scrolled");
@@ -69,6 +96,7 @@ export function setupMobileMenu() {
 
   function closeMenu() {
     mobileMenu.classList.remove("active");
+    setMenuState(false);
 
     hamMenu.classList.remove("active");
 
@@ -105,6 +133,7 @@ export function setupMobileMenu() {
     //  Set depth on the container
 
     panelStack.push(targetPanel);
+    updatePanelAccess();
     mobileMenu.dataset.depth = panelStack.length; // depth 1, 2, 3...
   }
 
@@ -124,6 +153,7 @@ export function setupMobileMenu() {
     });
 
     const previousPanel = panelStack[panelStack.length - 1];
+    updatePanelAccess();
 
     if (panelStack.length > 1) {
       previousPanel.classList.add("panel-behind");
@@ -165,7 +195,7 @@ export function setupMobileMenu() {
   /* RESIZE CLEANUP */
 
   window.addEventListener("resize", () => {
-    if (window.innerWidth >= 768) {
+    if (window.innerWidth > 768 && mobileMenu.classList.contains("active")) {
       closeMenu();
     }
   });

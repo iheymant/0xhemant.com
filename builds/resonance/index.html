@@ -1,7 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8">
+    <meta charset="UTF-8" />
+    <script>
+      (() => {
+        let mode;
+        try { mode = localStorage.getItem("theme"); } catch {}
+        const dark = mode === "dark" || (mode !== "light" && matchMedia("(prefers-color-scheme: dark)").matches);
+        document.documentElement.dataset.theme = dark ? "dark" : "light";
+      })();
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Resonance | Experimental</title>
     <link
@@ -15,8 +23,9 @@
       type="image/svg+xml"
       sizes="16x16"
       href="/assets/branding/favicon/favicon-16-primary-normal-border.svg" />
+    <meta http-equiv="refresh" content="0; url=/builds/resonance/demo/" />
   </head>
   <body>
-
+    <p><a href="/builds/resonance/demo/">Open the Resonance demo</a></p>
   </body>
 </html>

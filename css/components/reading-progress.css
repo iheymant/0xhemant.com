@@ -24,3 +24,9 @@
   blur(2px);
 
 }
+
+@media (min-width: 769px) {
+  .reading-progress {
+    display: none;
+  }
+}

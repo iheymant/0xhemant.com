@@ -52,6 +52,8 @@ export function setupDropdownMenu() {
 
     currentMenu.classList.add("closing");
 
+    siteHeader.classList.add("menu-closing");
+
     siteHeader.classList.remove("dropdown-active");
 
     overlay.classList.remove("active");
@@ -60,6 +62,8 @@ export function setupDropdownMenu() {
       currentMenu.classList.remove("active");
 
       currentMenu.classList.remove("closing");
+
+      siteHeader.classList.remove("menu-closing");
 
       currentMenu = null;
     }, 350);
@@ -98,6 +102,9 @@ export function setupDropdownMenu() {
 
     currentMenu.classList.add("active");
 
+    const barHeight = siteHeader.querySelector(".navbar-content").offsetHeight;
+    siteHeader.style.setProperty("--menu-height", `${barHeight + targetMenu.offsetHeight + 1}px`);
+    siteHeader.classList.remove("menu-closing");
     siteHeader.classList.add("dropdown-active");
 
     overlay.classList.add("active");

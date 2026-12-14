@@ -1,7 +1,5 @@
-import { voicekeepScreenshots } from "../builds/voicekeep/screenshots.js";
-import { tracekeepScreenshots } from "../builds/tracekeep/screenshots.js";
+import { builds } from "../builds/index.js";
 
-export const screenshotsByProject = {
-  voicekeep: voicekeepScreenshots,
-  tracekeep: tracekeepScreenshots,
-};
+export const screenshotsByProject = Object.fromEntries(
+  builds.map((build) => [build.id, build.screenshots ?? []]),
+);

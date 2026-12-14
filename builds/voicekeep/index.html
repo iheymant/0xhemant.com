@@ -2,60 +2,41 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <script>
+      (() => {
+        let mode;
+        try { mode = localStorage.getItem("theme"); } catch {}
+        const system = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        document.documentElement.dataset.theme = mode && mode !== "system" ? mode : system;
+      })();
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Voice Keep - Beta | 0xhemant</title>
-    <meta
-      name="description"
-      content="VoiceKeep captures live meeting captions and turns them into readable, downloadable transcripts with speaker tracking and local session history.">
-
-    <meta name="theme-color" content="#0071e3" />
-
-    <link
-      rel="canonical"
-      href="https://0xhemant.com/builds/voicekeep/">
-
-    <meta
-      property="og:title"
-      content="VoiceKeep | Realtime Meeting Memory" />
-
-    <meta
-      property="og:description"
-      content="Capture live meeting captions, preserve speaker context, and keep downloadable transcripts with local session history." />
-
-    <meta
-      property="og:image"
-      content="https://0xhemant.com/assets/branding/meta/og/og-primary.png" />
-
-    <meta
-      property="og:image:width"
-      content="1200" />
-
-    <meta
-      property="og:image:height"
-      content="630" />
-
-    <meta
-      property="og:url"
-      content="https://0xhemant.com/builds/voicekeep/" />
-
-    <meta
-      property="og:type"
-      content="website" />
-    <link
-      rel="icon"
-      type="image/svg+xml"
-      sizes="32x32"
-      href="/assets/branding/favicon/favicon-32-primary-normal-border.svg" />
-
-    <link
-      rel="icon"
-      type="image/svg+xml"
-      sizes="16x16"
-      href="/assets/branding/favicon/favicon-16-primary-normal-border.svg" />
+    <meta name="description" content="VoiceKeep captures live meeting captions and turns them into readable, downloadable transcripts with speaker tracking and local session history." />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="canonical" href="https://0xhemant.com/builds/voicekeep/" />
+    <meta property="og:site_name" content="0xhemant" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Voice Keep - Beta | 0xhemant" />
+    <meta property="og:description" content="VoiceKeep captures live meeting captions and turns them into readable, downloadable transcripts with speaker tracking and local session history." />
+    <meta property="og:url" content="https://0xhemant.com/builds/voicekeep/" />
+    <meta property="og:image" content="https://0xhemant.com/assets/branding/meta/og/og-primary.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="/assets/branding/favicon/favicon-32-primary-normal-border.svg" />
+    <link rel="apple-touch-icon" href="/assets/branding/favicon/0xhemant-touch-icon.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
     <link rel="stylesheet" href="/css/main.css" />
     <link rel="stylesheet" href="/css/builds/builds-css/hero.css" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"VoiceKeep","description":"Capture and save live meeting captions from Online Meetings with speaker tracking and conversational flow.","url":"https://0xhemant.com/builds/voicekeep/"}</script>
   </head>
-  <body>
+  <body data-build="voicekeep">
+    <noscript>
+      <h1>Voice Keep - Beta | 0xhemant</h1>
+      <p>VoiceKeep captures live meeting captions and turns them into readable, downloadable transcripts with speaker tracking and local session history.</p>
+      <p>This site needs JavaScript. <a href="/">Home</a> · <a href="/builds/">Builds</a> · <a href="/support/">Support</a></p>
+    </noscript>
     <div class="nav-update-banner">
     </div>
     <div id="header"></div>
@@ -78,6 +59,6 @@
 
     <script
       type="module"
-      src="/js/pages/builds/voicekeep/voicekeep-page.js"></script>
+      src="/js/pages/builds/build-page.js"></script>
   </body>
 </html>

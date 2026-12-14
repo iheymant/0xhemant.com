@@ -25,6 +25,8 @@ export function renderDesktopNav() {
 
     </ul>
 
+    <div class="theme-switch theme-switch--nav" data-theme-switch="header"></div>
+
     <button class="ham-menu">
 
         <span></span>

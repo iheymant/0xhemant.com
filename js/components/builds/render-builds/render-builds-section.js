@@ -1,4 +1,4 @@
-import { buildsProjectsData } from '/data/builds/index.js';
+import { buildsProjectsData } from "/js/features/builds.js";
 
 
 export function renderBuildSection(status) {
@@ -114,6 +114,7 @@ export function renderBuildSection(status) {
 
       <div class="container">
 
+        <h1>${document.title.split(" | ")[0]}</h1>
         <div class="builds-grid">
 
           ${projectsHTML}
@@ -131,7 +132,7 @@ export function renderBuildSection(status) {
 const emptyText = 'Currently there are no Builds here! stay tuned when new ones get added!'
 
 const emptyBuildsImage =
-  '/assets/empty/no-builds.png';
+  '/assets/empty/no-builds.webp';
 
 
 
@@ -154,11 +155,11 @@ export function renderEmptyBuilds() {
 
 
 
-          <h2 class="empty-builds-title">
+          <h1 class="empty-builds-title">
 
             Nothing here yet.
 
-          </h2>
+          </h1>
 
 
 
