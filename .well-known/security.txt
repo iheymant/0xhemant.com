@@ -1,0 +1,4 @@
+Contact: mailto:help@0xhemant.com
+Expires: 2027-12-01T00:00:00Z
+Preferred-Languages: en
+Canonical: https://0xhemant.com/.well-known/security.txt
