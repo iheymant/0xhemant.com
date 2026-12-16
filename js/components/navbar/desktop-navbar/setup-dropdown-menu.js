@@ -103,7 +103,10 @@ export function setupDropdownMenu() {
     currentMenu.classList.add("active");
 
     const barHeight = siteHeader.querySelector(".navbar-content").offsetHeight;
-    siteHeader.style.setProperty("--menu-height", `${barHeight + targetMenu.offsetHeight + 1}px`);
+    siteHeader.style.setProperty(
+      "--menu-height",
+      `${barHeight + targetMenu.offsetHeight + 1}px`,
+    );
     siteHeader.classList.remove("menu-closing");
     siteHeader.classList.add("dropdown-active");
 
@@ -114,12 +117,23 @@ export function setupDropdownMenu() {
 
   /*  TRIGGER EVENTS */
 
+  const openDelay = 130;
+  let openTimer;
+
   triggers.forEach((trigger) => {
     trigger.addEventListener("pointerenter", () => {
       const menuId = trigger.dataset.menu;
+      clearTimeout(openTimer);
 
-      openMenu(menuId);
+      if (siteHeader.classList.contains("dropdown-active")) {
+        openMenu(menuId);
+        return;
+      }
+
+      openTimer = setTimeout(() => openMenu(menuId), openDelay);
     });
+
+    trigger.addEventListener("pointerleave", () => clearTimeout(openTimer));
   });
 
   /*  NORMAL LINKS */
