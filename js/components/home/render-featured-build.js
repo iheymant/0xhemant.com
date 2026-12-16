@@ -25,8 +25,10 @@ export function renderFeaturedBuild() {
       <div class="featured-container-heading">Now Building</div>
 
       <div class="featured-build-layout">
-      
-       <img class="featured-build-image" src=${featuredBuildImageSrc} alt = ${featuredBuildImageAltText}>
+
+       <a class="icon-link" href="${featuredBuildRedirectButtonUrl}" aria-label="Open ${featuredBuildName}">
+         <img class="featured-build-image" src=${featuredBuildImageSrc} alt="">
+        </a>
 
         <div class="featured-build-content">
 
@@ -34,7 +36,7 @@ export function renderFeaturedBuild() {
          <p class="featured-build-tagline">${featuredBuildTagline}</p>
 
           <ul class="featured-build-highlights">
-           
+
            ${featuredBuildHighlights}
 
           </ul>
@@ -43,7 +45,7 @@ export function renderFeaturedBuild() {
            <div class="featured-build-status">${featuredBuildTagStatus}</div>
            <span class="featured-build-updated">Updated ${lastUpdatedDate}</span>
           </div>
-        
+
        <a
         class="featured-build-redirect-button"
         href="${featuredBuildRedirectButtonUrl}"
