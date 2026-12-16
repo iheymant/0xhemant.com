@@ -25,7 +25,7 @@ export function renderBuildsHero() {
       class="
         btn
         btn-secondary
-      "
+      " disabled aria-disabled="true" title="planned as upcoming feature."
     >
 
       Why I build in public
