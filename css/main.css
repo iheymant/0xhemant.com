@@ -16,7 +16,7 @@
 
 .legal-document { padding-block: 7rem 4rem; }
 .legal-document > * { max-width: 70ch; }
-.legal-document section { scroll-margin-top: calc(var(--navbar-offset) + 5rem); margin-top: 2rem; }
+.legal-document section { scroll-margin-top: 5rem; margin-top: 2rem; }
 .legal-document a { color: var(--accent); }
 .legal-document nav { margin-block: 1.5rem; }
 .legal-document h2 a { color: var(--text); text-decoration: none; }
@@ -231,7 +231,7 @@ button,
 .site-header {
   position: fixed;
 
-  top: var(--navbar-offset);
+  top: var(--header-top, 0px);
   left: 0;
 
   width: 100%;
@@ -260,7 +260,7 @@ button,
 }
 
 .site-header.hidden:not(.dropdown-active):not(:focus-within) {
-  transform: translateY(calc(-100% - var(--navbar-offset)));
+  transform: translateY(calc(-100% - var(--header-top, 0px)));
 }
 
 .site-header.scrolled {
@@ -316,13 +316,6 @@ button,
 
   backdrop-filter: blur(1px);
 
-}
-
-
-.site-header.scrolled,
-.site-header.dropdown-active,
-.site-header.menu-closing {
-  border-bottom-color: var(--border);
 }
 
 .site-header.menu-closing,
@@ -2967,7 +2960,7 @@ body.mobile-menu-open {
 
 .nav-update-banner {
   display: flex;
-  position: fixed;
+  position: absolute;
   inset: 0 0 auto;
   width: 100%;
   z-index: 9999;
@@ -4344,12 +4337,12 @@ body.mobile-menu-open {
 }
 
 .theme-switch--top-left {
-  top: calc(var(--navbar-offset, 0px) + 4.5rem + var(--float-y));
+  top: calc(var(--header-top, 0px) + 4.5rem + var(--float-y));
   left: var(--float-x);
 }
 
 .theme-switch--top-right {
-  top: calc(var(--navbar-offset, 0px) + 4.5rem + var(--float-y));
+  top: calc(var(--header-top, 0px) + 4.5rem + var(--float-y));
   right: var(--float-x);
 }
 

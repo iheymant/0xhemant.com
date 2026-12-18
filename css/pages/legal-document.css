@@ -1,6 +1,6 @@
 .legal-document { padding-block: 7rem 4rem; }
 .legal-document > * { max-width: 70ch; }
-.legal-document section { scroll-margin-top: calc(var(--navbar-offset) + 5rem); margin-top: 2rem; }
+.legal-document section { scroll-margin-top: 5rem; margin-top: 2rem; }
 .legal-document a { color: var(--accent); }
 .legal-document nav { margin-block: 1.5rem; }
 .legal-document h2 a { color: var(--text); text-decoration: none; }

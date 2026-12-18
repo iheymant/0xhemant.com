@@ -1,7 +1,7 @@
 .site-header {
   position: fixed;
 
-  top: var(--navbar-offset);
+  top: var(--header-top, 0px);
   left: 0;
 
   width: 100%;
@@ -30,7 +30,7 @@
 }
 
 .site-header.hidden:not(.dropdown-active):not(:focus-within) {
-  transform: translateY(calc(-100% - var(--navbar-offset)));
+  transform: translateY(calc(-100% - var(--header-top, 0px)));
 }
 
 .site-header.scrolled {
@@ -86,13 +86,6 @@
 
   backdrop-filter: blur(1px);
 
-}
-
-
-.site-header.scrolled,
-.site-header.dropdown-active,
-.site-header.menu-closing {
-  border-bottom-color: var(--border);
 }
 
 .site-header.menu-closing,

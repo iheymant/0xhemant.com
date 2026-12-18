@@ -57,12 +57,12 @@
 }
 
 .theme-switch--top-left {
-  top: calc(var(--navbar-offset, 0px) + 4.5rem + var(--float-y));
+  top: calc(var(--header-top, 0px) + 4.5rem + var(--float-y));
   left: var(--float-x);
 }
 
 .theme-switch--top-right {
-  top: calc(var(--navbar-offset, 0px) + 4.5rem + var(--float-y));
+  top: calc(var(--header-top, 0px) + 4.5rem + var(--float-y));
   right: var(--float-x);
 }
 

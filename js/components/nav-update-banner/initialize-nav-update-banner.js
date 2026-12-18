@@ -11,19 +11,29 @@ export function initializeNavUpdateBanner() {
 
   if (!shouldRenderNavUpdateBanner()) {
     document.body.classList.remove("has-update-banner");
-      document.body.style.removeProperty("--navbar-offset");
+    document.body.style.removeProperty("--navbar-offset");
+    document.body.style.removeProperty("--header-top");
 
     return;
   }
 
   document.body.classList.add("has-update-banner");
 
-  bannerContainer.classList.add('active');
+  bannerContainer.classList.add("active");
 
-  new ResizeObserver(() => {
-    const visible = document.body.classList.contains("has-update-banner");
-    document.body.style.setProperty("--navbar-offset", visible ? `${bannerContainer.offsetHeight}px` : "0px");
-  }).observe(bannerContainer);
+  function updateHeaderTop() {
+    const bannerHeight = document.body.classList.contains("has-update-banner")
+      ? bannerContainer.offsetHeight
+      : 0;
+    const top = Math.min(
+      bannerHeight,
+      Math.max(0, bannerHeight - window.scrollY),
+    );
+    document.body.style.setProperty("--navbar-offset", `${bannerHeight}px`);
+    document.body.style.setProperty("--header-top", `${top}px`);
+  }
+
+  new ResizeObserver(updateHeaderTop).observe(bannerContainer);
 
   bannerContainer.innerHTML = renderNavUpdateBanner();
 
@@ -39,20 +49,17 @@ export function initializeNavUpdateBanner() {
     banner.classList.add("nav-updates--hidden");
 
     document.body.classList.remove("has-update-banner");
-      document.body.style.removeProperty("--navbar-offset");
+    document.body.style.removeProperty("--navbar-offset");
+    document.body.style.removeProperty("--header-top");
   });
 
-  let bannerHidden = false;
-
-  function handleScroll() {
-    if (window.scrollY > 400) {
-      banner.classList.add("nav-updates--hidden");
-      document.body.classList.remove("has-update-banner");
-      document.body.style.removeProperty("--navbar-offset");
-
-      window.removeEventListener("scroll", handleScroll);
-    }
-  }
-
-  window.addEventListener("scroll", handleScroll);
+  let scrollFrame;
+  window.addEventListener(
+    "scroll",
+    () => {
+      cancelAnimationFrame(scrollFrame);
+      scrollFrame = requestAnimationFrame(updateHeaderTop);
+    },
+    { passive: true },
+  );
 }
