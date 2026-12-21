@@ -2,7 +2,7 @@ export const privacy = {
   id: "privacy",
   title: "Privacy Policy",
   description: "What 0xhemant.com stores and processes.",
-  updated: "2026-12-13",
+  updated: "2026-12-21",
   sections: [
     {
       id: "scope",
