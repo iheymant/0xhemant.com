@@ -1,4 +1,7 @@
 export function setupDropdownMenu() {
+  const closeOnScrollDistance = 30;
+  let scrollOrigin = 0;
+
   const siteHeader = document.querySelector(".site-header");
 
   const triggers = document.querySelectorAll(".dropdown-trigger");
@@ -73,6 +76,8 @@ export function setupDropdownMenu() {
 
   function openMenu(menuId) {
     clearTimeout(closeTimeout);
+
+    scrollOrigin = window.scrollY; 
 
     const targetMenu = document.querySelector(`#${menuId}`);
 
@@ -167,4 +172,18 @@ export function setupDropdownMenu() {
   /* RESIZE */
 
   window.addEventListener("resize", updateOverlaySize);
+
+  /* CLOSE ON SCROLL */
+
+  window.addEventListener(
+    "scroll",
+    () => {
+      if (!siteHeader.classList.contains("dropdown-active")) return;
+
+      if (Math.abs(window.scrollY - scrollOrigin) > closeOnScrollDistance) {
+        closeMenus();
+      }
+    },
+    { passive: true },
+  );
 }
