@@ -33,6 +33,7 @@
 @import "/css/components/build-card.css";
 @import "/css/components/nav-update-banner.css";
 @import "/css/components/builds-icon.css";
+@import "/css/components/changelog.css";
 
 /* pages */
 @import "/css/pages/home/home.css";
@@ -53,8 +54,8 @@
 /* responsiveness */
 @import "/css/responsive/legal-responsive.css";
 @import "/css/builds/builds-css/responsive.css";
-@import "/css/responsive/legal-responsive.css"
-    
+@import "/css/responsive/legal-responsive.css";
+
 
 @import "/css/components/lightbox.css";
 @import "/css/theme/motion.css";

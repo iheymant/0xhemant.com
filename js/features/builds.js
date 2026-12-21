@@ -16,7 +16,6 @@ function normalizeBuild(build) {
     resourceLinks: [],
     stack: [],
     screenshots: [],
-    changelog: [],
     sections: [],
     thumbnail: fallbackImage,
     logo: fallbackImage,

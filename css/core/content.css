@@ -1,17 +1,17 @@
-:is(.legal-document, .legal-page, .build-changelog) :is(ul, ol):not(.updates-list) {
+:is(.legal-document, .legal-page) :is(ul, ol):not(.updates-list) {
   margin: 0.75rem 0;
   padding: 0;
   list-style: none;
 }
 
-:is(.legal-document, .legal-page, .build-changelog) :is(ul, ol):not(.updates-list) > li {
+:is(.legal-document, .legal-page) :is(ul, ol):not(.updates-list) > li {
   position: relative;
   margin: 0.4rem 0;
   padding-left: 1.35rem;
   line-height: var(--leading-body);
 }
 
-:is(.legal-document, .legal-page, .build-changelog) :is(ul, ol):not(.updates-list) > li::before {
+:is(.legal-document, .legal-page) :is(ul, ol):not(.updates-list) > li::before {
   content: "";
   position: absolute;
   top: calc(0.5lh - 3px);
@@ -28,19 +28,6 @@
   font-size: var(--text-mid);
 }
 
-.build-changelog {
-  margin-block: 3rem;
-}
-
-.build-changelog h2 {
-  font-size: var(--text-lg);
-}
-
-.build-changelog h3 {
-  margin-top: 1.5rem;
-  color: var(--text-muted);
-  font-size: var(--text-base);
-}
 
 .legal-page {
   width: min(100% - 2rem, 1200px);
