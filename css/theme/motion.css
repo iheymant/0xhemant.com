@@ -17,3 +17,14 @@
   opacity: 0;
   translate: 0 1rem;
 }
+
+.scroll-restored :is(#app, #footer) {
+  animation: page-in var(--duration) var(--ease-out);
+}
+
+@keyframes page-in {
+  from {
+    opacity: 0;
+    translate: 0 1rem;
+  }
+}

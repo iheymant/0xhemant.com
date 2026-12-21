@@ -30,6 +30,13 @@ if (app && source) {
       <div class="changelog-list">${renderSkeleton()}</div>
     </article>`;
 
+  app.querySelector(".changelog-back").addEventListener("click", (event) => {
+    const cameFromBuild = document.referrer.startsWith(`${location.origin}/builds/${build.id}/`) && !document.referrer.includes("/changelog/");
+    if (!cameFromBuild || history.length < 2) return;
+    event.preventDefault();
+    history.back();
+  });
+
   const list = app.querySelector(".changelog-list");
 
   try {
