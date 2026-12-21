@@ -29,7 +29,6 @@ export function setupMobileMenu() {
   function setMenuState(isOpen) {
     hamMenu.setAttribute("aria-expanded", String(isOpen));
     mobileMenu.inert = !isOpen;
-    document.documentElement.style.overflow = isOpen ? "hidden" : "";
     document.querySelectorAll("main, #footer, .nav-update-banner").forEach((element) => {
       element.inert = isOpen;
     });
