@@ -43,3 +43,12 @@
 .legal-document section {
   padding-bottom: 1.5rem;
 }
+
+.build-text a {
+  color: var(--accent);
+  text-underline-offset: 3px;
+}
+
+.build-text a:hover {
+  text-decoration-thickness: 2px;
+}

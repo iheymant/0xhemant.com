@@ -69,14 +69,14 @@ export const voicekeep = {
     },
   ],
   seo: {
-    title: "Voice Keep - Beta | 0xhemant",
+    title: "VoiceKeep | 0xhemant",
 
     description:
       "VoiceKeep captures live meeting captions and turns them into readable, downloadable transcripts with speaker tracking and local session history.",
 
     keywords: ["meeting", "transcript", "memory", "voice"],
   },
-  version: "0.2.0 [Beta]",
+  version: "0.2.15",
   stack: ["html", "javascript", "css", "Chrome-Extension-Api"],
   launchedDate: "2026-06-14",
   lastUpdatedDate: "2026-12-08",

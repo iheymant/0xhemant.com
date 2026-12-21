@@ -108,19 +108,22 @@ export const voicekeepContents = {
         ],
       },
       {
-        title: "Beta status",
+        title: "Compatibility and updates",
 
         paragraphs: [
           `
-    VoiceKeep is currently in
-    active beta development.
+    VoiceKeep works with Google Meet.
+    If Google changes how Meet works,
+    VoiceKeep may stop working
+    until it is updated.
     `,
 
           `
-    New export options,
-    customization features,
-    and workflow improvements
-    are planned for future updates.
+    Any such issue is fixed as soon as possible.
+    If something stops working, send a message
+    through the
+    <a href="/support/?type=bug&amp;build=voicekeep">Support page</a>
+    and I will look into it.
     `,
         ],
       },
