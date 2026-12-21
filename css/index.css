@@ -33,6 +33,7 @@
 @import "/css/components/build-card.css";
 @import "/css/components/nav-update-banner.css";
 @import "/css/components/builds-icon.css";
+@import "/css/components/changelog.css";
 
 /* pages */
 @import "/css/pages/home/home.css";

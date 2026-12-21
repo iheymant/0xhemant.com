@@ -37,6 +37,20 @@ for (const build of buildPages) {
   writePage(page, "builds/tracekeep/index.html");
   pages.push(page);
 
+  if (build.repo) {
+    const changelog = {
+      path: `${path}changelog/`,
+      file: `builds/${build.id}/changelog/index.html`,
+      buildId: build.id,
+      title: `Changelog | ${build.name}`,
+      description: `Release notes for ${build.name}.`,
+      noindex: true,
+      rewrite: (html) => html.replace("/js/pages/builds/privacy-page.js", "/js/pages/builds/changelog-page.js"),
+    };
+    writePage(changelog, "builds/tracekeep/privacy/index.html");
+    pages.push(changelog);
+  }
+
   if (!build.privacy) continue;
   const privacy = {
     path: `${path}privacy/`,

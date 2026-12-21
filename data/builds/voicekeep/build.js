@@ -1,6 +1,5 @@
 import { voicekeepContents } from "./content.js";
 import { voicekeepScreenshots } from "./screenshots.js";
-import { voicekeepChangelog } from "./changelog.js";
 import { voicekeepPrivacyContent } from "./privacy.js";
 
 export const voicekeep = {
@@ -14,6 +13,8 @@ export const voicekeep = {
   featured: false,
   category: ["productivity", "browser-extension"],
   type: "extension",
+  repo: "iheymant/voicekeep-extension",
+  changelogSource: { branch: "main", file: "CHANGELOG.md" },
   highlights: [
     "Never lose meeting context",
     "Instant downloadable transcripts",
@@ -70,7 +71,8 @@ export const voicekeep = {
   seo: {
     title: "Voice Keep - Beta | 0xhemant",
 
-    description: "VoiceKeep captures live meeting captions and turns them into readable, downloadable transcripts with speaker tracking and local session history.",
+    description:
+      "VoiceKeep captures live meeting captions and turns them into readable, downloadable transcripts with speaker tracking and local session history.",
 
     keywords: ["meeting", "transcript", "memory", "voice"],
   },
@@ -88,6 +90,5 @@ export const voicekeep = {
   },
   sections: voicekeepContents["voicekeep"].sections,
   screenshots: voicekeepScreenshots,
-  changelog: voicekeepChangelog,
   privacy: voicekeepPrivacyContent,
 };
